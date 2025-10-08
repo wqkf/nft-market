@@ -22,7 +22,7 @@ describe("NFT Marketplace AMM", function () {
     console.log("NFTMarketplaceAMM deployed to:", await nftMarketplace.getAddress());
 
     // 设置市场地址并预铸造
-    await nftCollection.setMarketplace(nftMarketplace.getAddress());
+    await nftCollection.setMarketplace(await nftMarketplace.getAddress());
     await nftCollection.premintToMarketplace(20);
     
     // 初始化流动性池
