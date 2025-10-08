@@ -12,7 +12,6 @@ npx hardhat test
 npx hardhat run scripts/deploy.js --network sepolia
 
 ### 运行前端
-cd frontend
 npm run dev
 
 设计决策
