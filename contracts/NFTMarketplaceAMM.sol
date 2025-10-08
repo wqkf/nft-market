@@ -19,7 +19,7 @@ contract NFTMarketplaceAMM is ReentrancyGuard, Ownable, IERC721Receiver {
      // 使用EnumerableSet来跟踪池中的NFT tokenId
     EnumerableSet.UintSet private nftPool;
 
-    uint256 public constant FEE_PERCENT = 1; // 1% 手续费
+    uint256 public constant FEE_PERCENT = 2; // 2% 手续费
     uint256 public constant SLIPPAGE_LIMIT = 10; // 10% 滑点限制
     
     event NFTBought(address indexed buyer, uint256 tokenId, uint256 price);
