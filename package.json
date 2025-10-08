@@ -1,28 +1,33 @@
 {
+  "name": "nft-market",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "react-scripts test",
+    "build": "react-scripts build",
+    "dev": "react-scripts start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
   "devDependencies": {
-    "@matterlabs/hardhat-zksync-deploy": "^0.6.3",
-    "@matterlabs/hardhat-zksync-solc": "^0.3.14",
-    "@nomiclabs/hardhat-ethers": "^2.0.5",
-    "@nomiclabs/hardhat-etherscan": "^3.1.7",
-    "@nomiclabs/hardhat-waffle": "^2.0.2",
-    "@openzeppelin/contracts": "4.4.2",
-    "@openzeppelin/contracts-upgradeable": "4.4.2",
-    "@openzeppelin/hardhat-upgrades": "^1.16.0",
-    "@uniswap/lib": "4.0.1-alpha",
-    "@uniswap/v2-core": "1.0.1",
-    "chai": "^4.3.4",
-    "dotenv": "^10.0.0",
-    "esm": "^3.2.25",
-    "ethereum-waffle": "^3.4.0",
-    "ethereumjs-tx": "^2.1.2",
-    "ethers": "^5.5.3",
-    "hardhat": "^2.8.2",
-    "hardhat-gas-reporter": "^1.0.6",
-    "solidity-coverage": "^0.7.17",
-    "web3": "^1.7.1"
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.22.0",
+    "hardhat-deploy": "^0.11.34",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
-    "undici": "^5.23.0",
-    "xmlhttprequest": "^1.8.0"
+    "@chainlink/contracts": "^0.6.1",
+    "@chainlink/contracts-ccip": "^1.6.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@openzeppelin/contracts-upgradeable": "^5.0.0",
+    "@uniswap/v2-core": "^1.0.1",
+    "@uniswap/v2-periphery": "^1.1.0-beta.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-scripts": "^5.0.1"
   }
 }
