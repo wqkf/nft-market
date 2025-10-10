@@ -9,10 +9,9 @@ npx hardhat compile
 npx hardhat test
 
 ###部署到sepolia
-npx hardhat run scripts/deploy.js --network sepolia
+npx hardhat run scripts/deploy.ts --network sepolia
 
 ### 运行前端
-cd frontend
 npm run dev
 
 设计决策
