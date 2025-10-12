@@ -31,5 +31,7 @@ npm run dev
 
 前端需要钱包连接支持
 
-![测试截图](./5b45af761d17826e6206da49e8d42983.png)
+<img width="683" height="554" alt="5b45af761d17826e6206da49e8d42983" src="https://github.com/user-attachments/assets/f1e17ecc-e747-4b31-9382-c505f04161f8" />
+
+
 
