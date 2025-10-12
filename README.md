@@ -31,5 +31,5 @@ npm run dev
 
 前端需要钱包连接支持
 
-![alt text](5b45af761d17826e6206da49e8d42983.png)
+![测试截图](5b45af761d17826e6206da49e8d42983.png)
 
